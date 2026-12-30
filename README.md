@@ -1,6 +1,8 @@
 # Nexvar Launcher
 
 GTK 4 + Libadwaita desktop application launcher with a dedicated **Security Tools** category for browsing BlackArch and Arch packages.
+![Uploading 20261230134414.png…]()
+
 
 ## Features
 
