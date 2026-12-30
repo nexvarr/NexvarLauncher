@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "non_tool_packages": [
+    "blackarch-keyring",
+    "blackarch-mirrorlist",
+    "python-ptrace",
+    "sbc"
+  ],
+  "known_gui_tools": {
+    "burpsuite": "burpsuite",
+    "ghidra": "ghidra",
+    "wireshark-qt": "org.wireshark.Wireshark",
+    "zaproxy": "zaproxy",
+    "maltego": "maltego",
+    "cutter": "re.rizin.cutter"
+  },
+  "known_binaries": {
+    "bloodhound-python": "bloodhound-python",
+    "evil-winrm": "evil-winrm",
+    "netexec": "netexec",
+    "ligolo-ng": "ligolo-ng-proxy"
+  },
+  "arch_tools": [
+    {
+      "name": "nmap",
+      "binary": "nmap",
+      "gui": false,
+      "groups": ["blackarch-scanner", "blackarch-recon", "blackarch-fingerprint"],
+      "description": "Utility for network discovery and security auditing.",
+      "url": "https://github.com/nmap/nmap",
+      "install_command": ["sudo", "pacman", "-S", "--needed", "nmap"]
+    },
+    {
+      "name": "metasploit",
+      "binary": "msfconsole",
+      "gui": false,
+      "groups": ["blackarch-exploitation", "blackarch-fuzzer", "blackarch-scanner"],
+      "description": "Open-source platform for developing, testing, and using exploit code.",
+      "url": "https://github.com/rapid7/metasploit-framework",
+      "install_command": ["sudo", "pacman", "-S", "--needed", "metasploit"]
+    },
+    {
+      "name": "hydra",
+      "binary": "hydra",
+      "gui": false,
+      "groups": ["blackarch-cracker"],
+      "description": "Network logon testing tool supporting multiple protocols.",
+      "url": "https://github.com/vanhauser-thc/thc-hydra",
+      "install_command": ["sudo", "pacman", "-S", "--needed", "hydra"]
+    },
+    {
+      "name": "john",
+      "binary": "john",
+      "gui": false,
+      "groups": ["blackarch-cracker"],
+      "description": "Password security auditing and recovery utility.",
+      "url": "https://github.com/openwall/john",
+      "install_command": ["sudo", "pacman", "-S", "--needed", "john"]
+    },
+    {
+      "name": "hashcat",
+      "binary": "hashcat",
+      "gui": false,
+      "groups": ["blackarch-cracker"],
+      "description": "Advanced password recovery utility.",
+      "url": "https://github.com/hashcat/hashcat",
+      "install_command": ["sudo", "pacman", "-S", "--needed", "hashcat"]
+    },
+    {
+      "name": "sqlmap",
+      "binary": "sqlmap",
+      "gui": false,
+      "groups": ["blackarch-webapp", "blackarch-database", "blackarch-exploitation"],
+      "description": "Automated SQL injection testing and database security assessment tool.",
+      "url": "https://github.com/sqlmapproject/sqlmap",
+      "install_command": ["sudo", "pacman", "-S", "--needed", "sqlmap"]
+    },
+    {
+      "name": "nikto",
+      "binary": "nikto",
+      "gui": false,
+      "groups": ["blackarch-webapp", "blackarch-scanner"],
+      "description": "Web server scanner for security checks and outdated components.",
+      "url": "https://github.com/sullo/nikto",
+      "install_command": ["sudo", "pacman", "-S", "--needed", "nikto"]
+    },
+    {
+      "name": "gobuster",
+      "binary": "gobuster",
+      "gui": false,
+      "groups": ["blackarch-webapp", "blackarch-recon"],
+      "description": "Directory, file, DNS, and virtual-host discovery tool.",
+      "url": "https://github.com/OJ/gobuster",
+      "install_command": ["sudo", "pacman", "-S", "--needed", "gobuster"]
+    },
+    {
+      "name": "aircrack-ng",
+      "binary": "aircrack-ng",
+      "gui": false,
+      "groups": ["blackarch-wireless", "blackarch-cracker", "blackarch-sniffer"],
+      "description": "Wireless network security assessment suite.",
+      "url": "https://github.com/aircrack-ng/aircrack-ng",
+      "install_command": ["sudo", "pacman", "-S", "--needed", "aircrack-ng"]
+    },
+    {
+      "name": "binwalk",
+      "binary": "binwalk",
+      "gui": false,
+      "groups": ["blackarch-firmware", "blackarch-forensic", "blackarch-reversing"],
+      "description": "Firmware analysis and reverse-engineering utility.",
+      "url": "https://github.com/ReFirmLabs/binwalk",
+      "install_command": ["sudo", "pacman", "-S", "--needed", "binwalk"]
+    },
+    {
+      "name": "ghidra",
+      "binary": "ghidra",
+      "gui": true,
+      "icon": "ghidra",
+      "groups": ["blackarch-reversing", "blackarch-decompiler", "blackarch-disassembler"],
+      "description": "Software reverse-engineering framework maintained by the NSA.",
+      "url": "https://github.com/NationalSecurityAgency/ghidra",
+      "install_command": ["sudo", "pacman", "-S", "--needed", "ghidra"]
+    },
+    {
+      "name": "wireshark-qt",
+      "binary": "wireshark",
+      "gui": true,
+      "icon": "org.wireshark.Wireshark",
+      "groups": ["blackarch-sniffer", "blackarch-networking", "blackarch-forensic"],
+      "description": "Network traffic and protocol analyzer with a Qt interface.",
+      "url": "https://github.com/wireshark/wireshark",
+      "install_command": ["sudo", "pacman", "-S", "--needed", "wireshark-qt"]
+    },
+    {
+      "name": "tcpdump",
+      "binary": "tcpdump",
+      "gui": false,
+      "groups": ["blackarch-sniffer", "blackarch-networking"],
+      "description": "Command-line network packet analyzer.",
+      "url": "https://github.com/the-tcpdump-group/tcpdump",
+      "install_command": ["sudo", "pacman", "-S", "--needed", "tcpdump"]
+    },
+    {
+      "name": "rustscan",
+      "binary": "rustscan",
+      "gui": false,
+      "groups": ["blackarch-scanner", "blackarch-recon"],
+      "description": "Fast port-scanning utility designed to integrate with Nmap.",
+      "url": "https://github.com/RustScan/RustScan",
+      "install_command": ["sudo", "pacman", "-S", "--needed", "rustscan"]
+    },
+    {
+      "name": "masscan",
+      "binary": "masscan",
+      "gui": false,
+      "groups": ["blackarch-scanner", "blackarch-recon"],
+      "description": "High-speed TCP port scanner.",
+      "url": "https://github.com/robertdavidgraham/masscan",
+      "install_command": ["sudo", "pacman", "-S", "--needed", "masscan"]
+    },
+    {
+      "name": "wpscan",
+      "binary": "wpscan",
+      "gui": false,
+      "groups": ["blackarch-webapp", "blackarch-scanner"],
+      "description": "WordPress security scanner for vulnerabilities and misconfiguration.",
+      "url": "https://github.com/wpscanteam/wpscan",
+      "install_command": ["sudo", "pacman", "-S", "--needed", "wpscan"]
+    },
+    {
+      "name": "gdb",
+      "binary": "gdb",
+      "gui": false,
+      "groups": ["blackarch-debugger", "blackarch-reversing"],
+      "description": "Debugger for inspecting programs and binaries.",
+      "url": "https://sourceware.org/gdb/",
+      "install_command": ["sudo", "pacman", "-S", "--needed", "gdb"]
+    },
+    {
+      "name": "socat",
+      "binary": "socat",
+      "gui": false,
+      "groups": ["blackarch-networking", "blackarch-tunnel"],
+      "description": "Bidirectional relay for network sockets and data streams.",
+      "url": "http://www.dest-unreach.org/socat/",
+      "install_command": ["sudo", "pacman", "-S", "--needed", "socat"]
+    },
+    {
+      "name": "openbsd-netcat",
+      "binary": "nc",
+      "gui": false,
+      "groups": ["blackarch-networking", "blackarch-tunnel"],
+      "description": "TCP/IP utility for reading from and writing to network connections.",
+      "url": "https://www.openbsd.org/",
+      "install_command": ["sudo", "pacman", "-S", "--needed", "openbsd-netcat"]
+    },
+    {
+      "name": "perl-image-exiftool",
+      "binary": "exiftool",
+      "gui": false,
+      "groups": ["blackarch-forensic", "blackarch-misc"],
+      "description": "Utility for reading and editing metadata in media and documents.",
+      "url": "https://github.com/exiftool/exiftool",
+      "install_command": ["sudo", "pacman", "-S", "--needed", "perl-image-exiftool"]
+    },
+    {
+      "name": "impacket",
+      "gui": false,
+      "groups": ["blackarch-windows", "blackarch-exploitation", "blackarch-networking"],
+      "description": "Python classes and utilities for Windows network protocols.",
+      "url": "https://github.com/fortra/impacket",
+      "install_command": ["sudo", "pacman", "-S", "--needed", "impacket"]
+    }
+  ]
+}
